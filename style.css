@@ -1,0 +1,48 @@
+
+
+body{
+    font-family: Arial;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+.box a{
+    display: inline-block;
+    padding: 10px 20px;
+    background: green;
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    border-radius: 6px;
+}
+
+form{
+    width: 300px;
+    margin: auto;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    background: orange;
+    border: none;
+    cursor: pointer;
+}
+
+table{
+    width: 70%;
+    margin: auto;
+    border-collapse: collapse;
+}
+
+table, th, td{
+    border: 1px solid white;
+    padding: 10px;
+}
